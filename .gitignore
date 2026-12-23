@@ -1,0 +1,33 @@
+# 1. Dependencies (reinstalled via npm install)
+node_modules/
+
+# 2. Environment variables & secrets (MongoDB URI, JWT secrets, AWS/Cloudinary keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 3. Local file uploads & temporary files (if using multer/local storage)
+uploads/
+temp/
+tmp/
+
+# 4. Logs & runtime data
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pm2/
+
+# 5. Build / coverage outputs (if using TypeScript or testing)
+dist/
+build/
+coverage/
+
+# 6. OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
